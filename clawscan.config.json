@@ -1,0 +1,34 @@
+{
+  "clawscan": {
+    "version": "1.0.0",
+    "framework": "ClawHub Security Audits",
+    "owasp": "OWASP Agentic Skills Top 10",
+    "checks": {
+      "secrets": { "enabled": true, "severity": "high" },
+      "network_access": { "enabled": true, "severity": "medium" },
+      "code_execution": { "enabled": true, "severity": "high" },
+      "sensitive_paths": { "enabled": true, "severity": "high" },
+      "obfuscation": { "enabled": true, "severity": "medium" },
+      "metadata": { "enabled": true, "severity": "info" },
+      "permissions": { "enabled": true, "severity": "medium" },
+      "owasp_top_10": { "enabled": true, "severity": "medium" },
+      "supply_chain": { "enabled": true, "severity": "medium" },
+      "coherence": { "enabled": true, "severity": "info" }
+    },
+    "thresholds": {
+      "reject_on": ["critical"],
+      "warn_on": ["high"],
+      "review_on": ["medium"]
+    },
+    "auto_block": {
+      "hardcoded_private_keys": true,
+      "known_malicious_patterns": true,
+      "obfuscated_install_scripts": true
+    },
+    "integration": {
+      "openclaw_security_cli": true,
+      "pre_install_hook": true,
+      "continuous_monitoring": false
+    }
+  }
+}
