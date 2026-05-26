@@ -1,0 +1,170 @@
+{
+  "audit": {
+    "version": "1.0.0",
+    "framework": "ClawHub Security Audits",
+    "owasp": "OWASP Agentic Skills Top 10",
+    "timestamp": "2026-05-26T02:51:34.294Z",
+    "duration_ms": 39
+  },
+  "target": {
+    "path": "/home/kali/.openclaw/workspace/skills/agentmail",
+    "files_scanned": 8,
+    "total_findings": 18
+  },
+  "summary": {
+    "status": "Warn",
+    "risk_level": "high",
+    "highest_severity": "high",
+    "findings_by_severity": {
+      "critical": 0,
+      "high": 5,
+      "medium": 12,
+      "low": 0,
+      "info": 1
+    },
+    "categories_checked": [
+      "Secret Scanning",
+      "Network Access",
+      "Code Execution",
+      "Sensitive Paths",
+      "Obfuscation",
+      "Metadata",
+      "Permissions",
+      "OWASP Top 10",
+      "Supply Chain",
+      "Coherence"
+    ]
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "category": "Secret Scanning",
+      "message": "Password in URL found",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/SKILL.md",
+      "detail": "Line 20: https://console.agentmail.to)\n2. **Gener..."
+    },
+    {
+      "severity": "info",
+      "category": "Metadata",
+      "message": "Skill metadata found: SKILL.md",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/SKILL.md",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Prompt Injection",
+      "message": "Dynamic prompt construction detected",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/SKILL.md",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Data Leakage",
+      "message": "Potential sensitive data in logs/output",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/SKILL.md",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "Secret Scanning",
+      "message": "API Key (generic) found",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/_meta.json",
+      "detail": "Line 2: \"kn774b0rgjymq1xa54gak56sa97zwq1x\"..."
+    },
+    {
+      "severity": "medium",
+      "category": "Secret Scanning",
+      "message": "API Key (generic) found",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/references/API.md",
+      "detail": "Line 34: \"3fa85f64-5717-4562-b3fc-2c963f66afa6\"..."
+    },
+    {
+      "severity": "high",
+      "category": "Secret Scanning",
+      "message": "Password in URL found",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/references/API.md",
+      "detail": "Line 3: https://api.agentmail.to/v0`\n\n## Authent..."
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Data Leakage",
+      "message": "Potential sensitive data in logs/output",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/references/API.md",
+      "detail": ""
+    },
+    {
+      "severity": "high",
+      "category": "Secret Scanning",
+      "message": "Password in URL found",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/references/EXAMPLES.md",
+      "detail": "Line 69: https://your-app.com/webhook/support\",\n ..."
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Data Leakage",
+      "message": "Potential sensitive data in logs/output",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/references/EXAMPLES.md",
+      "detail": ""
+    },
+    {
+      "severity": "high",
+      "category": "Secret Scanning",
+      "message": "Password in URL found",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/references/WEBHOOKS.md",
+      "detail": "Line 0: https://ngrok.com/)\n2. Install: `brew in..."
+    },
+    {
+      "severity": "medium",
+      "category": "Permissions",
+      "message": "Environment variable reference found (verify it's not hardcoded)",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/references/WEBHOOKS.md",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Data Leakage",
+      "message": "Potential sensitive data in logs/output",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/references/WEBHOOKS.md",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "Network Access",
+      "message": "fetch() detected",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/scripts/check_inbox.py",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Data Leakage",
+      "message": "Potential sensitive data in logs/output",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/scripts/check_inbox.py",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Data Leakage",
+      "message": "Potential sensitive data in logs/output",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/scripts/send_email.py",
+      "detail": ""
+    },
+    {
+      "severity": "high",
+      "category": "Secret Scanning",
+      "message": "Password in URL found",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/scripts/setup_webhook.py",
+      "detail": "Line 7: https://myapp.com/webhook\" --create\n    ..."
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Data Leakage",
+      "message": "Potential sensitive data in logs/output",
+      "file": "/home/kali/.openclaw/workspace/skills/agentmail/scripts/setup_webhook.py",
+      "detail": ""
+    }
+  ],
+  "recommendations": [
+    "🟡 Address high-severity findings before production use.",
+    "🟢 Regularly re-audit after updates to catch new issues."
+  ]
+}

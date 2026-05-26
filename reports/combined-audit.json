@@ -1,0 +1,33 @@
+{
+  "audit": {
+    "version": "1.0.0",
+    "framework": "ClawHub Security Audits + OpenClaw CLI Security",
+    "owasp": "OWASP Agentic Skills Top 10",
+    "timestamp": "2026-05-26T02:51:34.487Z",
+    "skills_audited": 2
+  },
+  "overall": {
+    "pass": 0,
+    "review": 0,
+    "warn": 2,
+    "malicious": 0
+  },
+  "recommendations": [
+    "🔴 Rotate any hardcoded secrets found in skills",
+    "🟡 Review medium-severity findings before production",
+    "🟢 Run audit regularly after skill updates",
+    "✅ Consider the `openclaw security audit --fix` command for gateway-level issues"
+  ],
+  "skills": [
+    {
+      "path": "/home/kali/.openclaw/workspace/skills/agentmail",
+      "status": "Warn",
+      "risk_level": "high"
+    },
+    {
+      "path": "/home/kali/.openclaw/workspace/skills/clawhub-auditor",
+      "status": "Warn",
+      "risk_level": "high"
+    }
+  ]
+}

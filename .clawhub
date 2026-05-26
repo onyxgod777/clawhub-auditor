@@ -1,0 +1,17 @@
+{
+  "slug": "clawhub-auditor",
+  "name": "ClawHub Auditor",
+  "description": "Local ClawHub Security Audit implementation. Scans skills, plugins, and agent content for secrets, code execution, network access, obfuscation, OWASP Top 10 risks, and supply chain issues. Produces ClawHub-format audit reports with Pass/Review/Warn/Malicious status.",
+  "author": "$CLAW Team",
+  "version": "1.0.0",
+  "tags": ["security", "audit", "clawscan", "owasp", "vetting"],
+  "repository": "https://github.com/onyxgod777/clawhub-auditor",
+  "license": "MIT",
+  "permissions": ["filesystem:read", "network", "exec"],
+  "env": [],
+  "risk": "medium",
+  "audit_status": "pass",
+  "requirements": {
+    "node": ">=18.0.0"
+  }
+}

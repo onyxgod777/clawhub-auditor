@@ -1,0 +1,193 @@
+{
+  "audit": {
+    "version": "1.0.0",
+    "framework": "ClawHub Security Audits",
+    "owasp": "OWASP Agentic Skills Top 10",
+    "timestamp": "2026-05-26T02:51:34.386Z",
+    "duration_ms": 8
+  },
+  "target": {
+    "path": "/home/kali/.openclaw/workspace/skills/clawhub-auditor",
+    "files_scanned": 5,
+    "total_findings": 21
+  },
+  "summary": {
+    "status": "Warn",
+    "risk_level": "high",
+    "highest_severity": "high",
+    "findings_by_severity": {
+      "critical": 0,
+      "high": 8,
+      "medium": 11,
+      "low": 1,
+      "info": 1
+    },
+    "categories_checked": [
+      "Secret Scanning",
+      "Network Access",
+      "Code Execution",
+      "Sensitive Paths",
+      "Obfuscation",
+      "Metadata",
+      "Permissions",
+      "OWASP Top 10",
+      "Supply Chain",
+      "Coherence"
+    ]
+  },
+  "findings": [
+    {
+      "severity": "high",
+      "category": "Sensitive Path Access",
+      "message": "References sensitive path: /~\\/\\.ssh/",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/SKILL.md",
+      "detail": ""
+    },
+    {
+      "severity": "info",
+      "category": "Metadata",
+      "message": "Skill metadata found: SKILL.md",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/SKILL.md",
+      "detail": ""
+    },
+    {
+      "severity": "high",
+      "category": "Permissions",
+      "message": "Requests elevated/sudo permissions",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/SKILL.md",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "Permissions",
+      "message": "Environment variable reference found (verify it's not hardcoded)",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/SKILL.md",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "Permissions",
+      "message": "Environment variable reference found (verify it's not hardcoded)",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/clawscan.config.json",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "Network Access",
+      "message": "fetch() detected",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/reports/agentmail-audit.json",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "Permissions",
+      "message": "Environment variable reference found (verify it's not hardcoded)",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/reports/agentmail-audit.json",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "Network Access",
+      "message": "fetch() detected",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "Network Access",
+      "message": "curl command detected",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "Network Access",
+      "message": "wget command detected",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "high",
+      "category": "Code Execution",
+      "message": "eval() detected",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "high",
+      "category": "Code Execution",
+      "message": "exec() detected",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "high",
+      "category": "Code Execution",
+      "message": "spawn() detected",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "high",
+      "category": "Sensitive Path Access",
+      "message": "References sensitive path: /\\.env/",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "low",
+      "category": "Obfuscation",
+      "message": "Minified code detected",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "high",
+      "category": "Permissions",
+      "message": "Requests elevated/sudo permissions",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Insecure Output",
+      "message": "Raw HTML injection detected",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Data Leakage",
+      "message": "Potential sensitive data in logs/output",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scan.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "high",
+      "category": "Code Execution",
+      "message": "exec() detected",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scripts/clawscan-integrate.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "Permissions",
+      "message": "Environment variable reference found (verify it's not hardcoded)",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scripts/clawscan-integrate.mjs",
+      "detail": ""
+    },
+    {
+      "severity": "medium",
+      "category": "OWASP Top 10 - Data Leakage",
+      "message": "Potential sensitive data in logs/output",
+      "file": "/home/kali/.openclaw/workspace/skills/clawhub-auditor/scripts/clawscan-integrate.mjs",
+      "detail": ""
+    }
+  ],
+  "recommendations": [
+    "🟡 Review code execution patterns. Ensure input is sanitized before eval/exec.",
+    "🟡 Avoid obfuscated code. It reduces auditability and trust.",
+    "🟡 Address high-severity findings before production use.",
+    "🟢 Regularly re-audit after updates to catch new issues."
+  ]
+}
